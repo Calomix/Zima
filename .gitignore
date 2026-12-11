@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Entorno y configuracion local
+.env
+.env.*
+!.env.example
+.claude/
+voice_picks.txt
+*.log
+Thumbs.db
+.DS_Store
